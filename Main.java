@@ -13,5 +13,12 @@ public class Main {
         int b = leitor.nextInt();
         System.out.println("A soma dos dois números é: " + (a+b));
         leitor.close();
+        
+        Funcionario f1 = new Funcionario("Henrique", 23, "Rio Grande do Sul");
+        
+        Funcionario f2 = new Funcionario("Pietra", 30, "Rio Grande do Sul");
+
+        System.out.println(f1.getNome() + " " + f2.getNome());
+      
     }
 }
