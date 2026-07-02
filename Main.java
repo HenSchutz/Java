@@ -35,6 +35,13 @@ public class Main {
             System.out.println(" ");
         }
         leitor.close();
+        
+        Funcionario f1 = new Funcionario("Henrique", 23, "Rio Grande do Sul");
+        
+        Funcionario f2 = new Funcionario("Pietra", 30, "Rio Grande do Sul");
+
+        System.out.println(f1.getNome() + " " + f2.getNome());
+      
     }
     
     
